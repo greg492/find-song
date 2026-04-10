@@ -1,0 +1,24 @@
+[project]
+name = "audiograb"
+version = "0.1.0"
+description = "Download audio as high-quality MP3"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "yt-dlp",
+    "mutagen",
+    "spotipy",
+    "typer",
+    "rich",
+    "youtube-title-parse",
+    "requests",
+    "questionary>=2.1.1",
+]
+
+[project.scripts]
+audiograb = "audiograb.cli:app"
+ag = "audiograb.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
